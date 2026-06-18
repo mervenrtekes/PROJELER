@@ -1,0 +1,21 @@
+<Solution>
+  <Project Path="PROJE1/PROJE1.csproj" />
+  <Project Path="PROJE10/PROJE10.csproj" Id="0665bdbb-7491-4be0-80e4-592e775aa5b6" />
+  <Project Path="PROJE11/PROJE11.csproj" Id="4f3402b4-91c6-4c21-89bf-95d9a60d080f" />
+  <Project Path="PROJE12/PROJE12.csproj" Id="b18b7200-7122-439d-81c4-46ec018a16b2" />
+  <Project Path="PROJE13/PROJE13.csproj" Id="763611b6-5070-4411-98db-76131a6c0129" />
+  <Project Path="PROJE14/PROJE14.csproj" Id="006c584a-b6e0-4041-93e7-3a93b0ecbefa" />
+  <Project Path="PROJE15/PROJE15.csproj" Id="7309a554-5e87-414b-b558-51c05bad993f" />
+  <Project Path="PROJE16/PROJE16.csproj" Id="320d65c2-eff8-47b2-a058-a216de08459e" />
+  <Project Path="PROJE17/PROJE17.csproj" Id="5011057d-472b-4cf4-a866-e785f0a9ec2c" />
+  <Project Path="PROJE18/PROJE18.csproj" Id="5f9e2b6c-e3af-4678-a8ca-0255fc7f0dfc" />
+  <Project Path="PROJE2/PROJE2.csproj" />
+  <Project Path="PROJE20/PROJE20.csproj" Id="fa28a5b4-e2e0-4399-aefd-6d29575523f7" />
+  <Project Path="PROJE3/PROJE3.csproj" />
+  <Project Path="PROJE4/PROJE4.csproj" />
+  <Project Path="PROJE5/PROJE5.csproj" />
+  <Project Path="PROJE6/PROJE6.csproj" />
+  <Project Path="PROJE7/PROJE7.csproj" />
+  <Project Path="PROJE8/PROJE8.csproj" />
+  <Project Path="PROJE9/PROJE9.csproj" />
+</Solution>
